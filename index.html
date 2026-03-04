@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokémon Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="container">
+    <h1>Pokemon Team Builder</h1>
+    <h2>Name or ID</h2>
+
+    <div class="PokemonSearch">
+      <input id="Search" type="text" placeholder="Enter Pokémon Name or ID">
+      <button id="SearchButton">Find</button>
+    </div>
+
+    <div class="PokemonImage">
+      <img id="PokemonImageSprite" src="MissingNo.svg.png" alt="Image of a Pokemon">
+    </div>
+
+    <div class="PokemonAudio">
+        <audio id="PokemonAudio" controls></audio>
+    </div>
+
+    <div class="PokemonMoves">
+        <select id="Move1" disabled></select>
+        <select id="Move2" disabled></select>
+        <select id="Move3" disabled></select>
+        <select id="Move4" disabled></select>
+    </div>
+
+    <div class="ButtonArea">
+        <button id="PokemonButton">Add to Team</button>
+    </div>
+
+    <div class="PokemonTeam">
+
+    </div>
+
+</div>
+    <script src="app.js"></script>
+</body>
+
+</html>

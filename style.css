@@ -1,0 +1,106 @@
+body {
+    margin: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    place-items: center;
+    padding: 2px;
+    background: SkyBlue;
+    display: grid;
+}
+
+#container {
+    padding: 20px;
+    text-align: center;
+    width: 700px;
+    border-radius: 100px;
+    min-height: 75vh;
+    background: GhostWhite;
+    border: 5px solid Goldenrod;
+}
+
+h1 {
+    margin: 10px 0 10px;
+    font-size: 32px;
+}
+
+h2 {
+    margin: 10px;
+}
+
+.PokemonSearch  {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.PokemonSearch input, .PokemonSearch button {
+    padding: 0 12px;
+    box-sizing: border-box;
+    height: 40px;
+    font-size: 16px;
+}
+#Search {
+    width: 300px;
+    margin: 0 0 15px;
+
+}
+#SearchButton {
+    cursor: pointer;
+}
+
+.PokemonImage {
+    display: flex;
+    margin: 14px 0;
+    justify-content: center;
+}
+#PokemonImageSprite {
+    height: 400px;
+    object-fit: contain;
+    width: 400px;
+
+}
+
+.PokemonAudio {
+    display: flex;
+    margin: 5px;
+    justify-content: center;
+}
+
+.PokemonMoves {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 500px;
+    margin: 30px auto;
+    display: grid;
+}
+
+.PokemonMoves select {
+    padding: 5px;
+    font-size: 16px;
+}
+
+#PokemonButton {
+    padding: 12px 12px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.PokemonTeam {
+    margin: 20px;
+    font-size: 16px;
+    width: 700px;
+    text-align: center;
+}
+
+.TeamAddition {
+    gap: 10px;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    display: grid;
+    align-items: center;
+}
+
+.TeamAddition img {
+    height: 60px;
+    width: 60px;
+    object-fit: contain;
+}
